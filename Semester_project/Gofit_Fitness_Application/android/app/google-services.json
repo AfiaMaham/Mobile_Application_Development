@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "830664061342",
+    "project_id": "fitness-app-66600",
+    "storage_bucket": "fitness-app-66600.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830664061342:android:eb6f9b0eef49e3fa11268f",
+        "android_client_info": {
+          "package_name": "com.example.gofit_fitness_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF3Wyb3d62jOXycGIJZ7nWQsc3YNtYMaM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
